@@ -263,3 +263,21 @@ html, body {
   font-weight: bold;
   color: #27ae60;
 }
+/*Footer*/
+.footer {
+  background-color: #1f2937;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer__text {
+  color: #ffffff;
+  font-size: 14px;
+  margin: 0;
+}

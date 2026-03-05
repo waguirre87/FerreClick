@@ -1,9 +1,11 @@
 function Footer() {
   return (
-    <footer>
-      <p>© 2026 Ferreclick - Willam Aguirre</p>
+    <footer class="footer">
+      <div class="footer__container">
+        <p class="footer__text">© 2026 FerreClick - Willam Aguirre</p>
+      </div>
     </footer>
   );
 }
 
-export default Footer; // 👈 ESTA LÍNEA FALTA o está mal
+export default Footer;
